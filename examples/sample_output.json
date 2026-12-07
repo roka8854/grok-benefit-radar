@@ -1,0 +1,251 @@
+{
+  "mode": "heuristic",
+  "model": null,
+  "count": 8,
+  "warnings": [
+    "오프라인 모드: 규칙 기반 파서로 분석했습니다."
+  ],
+  "notices": [
+    {
+      "title": "2026 AI 아이디어 공모전 - 생활 속 인공지능 활용",
+      "organizer": "과학기술정보통신부",
+      "prize": "대상 1인 300만원 상당 상품권, 우수상 1인 100만원 상당 상품권",
+      "prize_value_krw": 3000000,
+      "winners": 15,
+      "deadline": "2026-12-24",
+      "days_left": 17,
+      "expired": false,
+      "conditions": [
+        "대한민국 국민 누구나",
+        "개인 또는 3인 이하 팀",
+        "본인인증 후 온라인 접수",
+        "아이디어 기획서 제출"
+      ],
+      "requires_sns": false,
+      "requires_login": true,
+      "ai_auto_entry_forbidden": true,
+      "url": "https://example.go.kr/ai-idea-2026",
+      "score": 78.6,
+      "score_breakdown": {
+        "per_winner_krw": 200000,
+        "value_part": 88.4,
+        "effort_multiplier": 0.89,
+        "penalty": 0.11,
+        "days_left": 17,
+        "expired": false
+      },
+      "source": "heuristic",
+      "raw_text": "2026 AI 아이디어 공모전 - 생활 속 인공지능 활용\n주최: 과학기술정보통신부\n경품: 대상 1인 300만원 상당 상품권, 우수상 1인 100만원 상당 상품권\n마감: 2026-12-24 18:00\n참여 조건: 대한민국 국민 누구나, 개인 또는 3인 이하 팀, 본인인증 후 온라인 접수, 아이디어 기획서 제출\n총 15명 선정\n안내: 생성형 AI를 활용한 일상 문제 해결 아이디어. AI 자동 응모 및 매크로 사용은 금지되며 적발 시 수상 취소.\nhttps://example.go.kr/ai-idea-2026"
+    },
+    {
+      "title": "LG전자 구독 캠페인 - 사연 응모",
+      "organizer": "LG전자",
+      "prize": "1인 80만원 상당 가전 교환권",
+      "prize_value_krw": 800000,
+      "winners": 5,
+      "deadline": "2026-12-18",
+      "days_left": 11,
+      "expired": false,
+      "conditions": [
+        "구독 서비스 상담 신청",
+        "사연 300자 이내 작성"
+      ],
+      "requires_sns": true,
+      "requires_login": false,
+      "ai_auto_entry_forbidden": false,
+      "url": "https://example.com/lg-subscription",
+      "score": 78.1,
+      "score_breakdown": {
+        "per_winner_krw": 160000,
+        "value_part": 86.7,
+        "effort_multiplier": 0.9,
+        "penalty": 0.1,
+        "days_left": 11,
+        "expired": false
+      },
+      "source": "heuristic",
+      "raw_text": "LG전자 구독 캠페인 - 사연 응모\n주최: LG전자\n경품: 1인 80만원 상당 가전 교환권\n마감: 12/18\n참여 조건: 구독 서비스 상담 신청, 사연 300자 이내 작성\n총 5명 선정\nhttps://example.com/lg-subscription"
+    },
+    {
+      "title": "이마트 겨울 감사 페스티벌 - 장보기 응모 이벤트",
+      "organizer": "이마트",
+      "prize": "1인 50만원 상품권",
+      "prize_value_krw": 500000,
+      "winners": 10,
+      "deadline": "2026-12-20",
+      "days_left": 13,
+      "expired": false,
+      "conditions": [
+        "이마트 앱 설치",
+        "로그인",
+        "행사 기간 내 5만원 이상 구매 영수증 등록",
+        "인스타그램 팔로우 후 해시태그 게시"
+      ],
+      "requires_sns": true,
+      "requires_login": true,
+      "ai_auto_entry_forbidden": false,
+      "url": "https://example.com/emart-winter-2026",
+      "score": 63.4,
+      "score_breakdown": {
+        "per_winner_krw": 50000,
+        "value_part": 78.3,
+        "effort_multiplier": 0.81,
+        "penalty": 0.19,
+        "days_left": 13,
+        "expired": false
+      },
+      "source": "heuristic",
+      "raw_text": "이마트 겨울 감사 페스티벌 - 장보기 응모 이벤트\n주최: 이마트\n경품: 1인 50만원 상품권\n마감: 2026-12-20\n참여 조건: 이마트 앱 설치 및 로그인, 행사 기간 내 5만원 이상 구매 영수증 등록, 인스타그램 팔로우 후 해시태그 게시\n총 10명 추첨\nhttps://example.com/emart-winter-2026"
+    },
+    {
+      "title": "현대자동차 아이오닉 시승 후기 이벤트",
+      "organizer": "현대자동차",
+      "prize": "1인 30만원 주유 상품권",
+      "prize_value_krw": 300000,
+      "winners": 30,
+      "deadline": "2027-01-10",
+      "days_left": 34,
+      "expired": false,
+      "conditions": [
+        "전국 시승센터 방문 시승",
+        "인스타그램 리포스트",
+        "후기 해시태그 게시"
+      ],
+      "requires_sns": true,
+      "requires_login": false,
+      "ai_auto_entry_forbidden": false,
+      "url": "https://example.com/hyundai-ioniq-testdrive",
+      "score": 58.7,
+      "score_breakdown": {
+        "per_winner_krw": 10000,
+        "value_part": 66.7,
+        "effort_multiplier": 0.88,
+        "penalty": 0.12,
+        "days_left": 34,
+        "expired": false
+      },
+      "source": "heuristic",
+      "raw_text": "현대자동차 아이오닉 시승 후기 이벤트\n주최: 현대자동차\n경품: 1인 30만원 주유 상품권\n마감: 2027-01-10\n참여 조건: 전국 시승센터 방문 시승, 인스타그램 리포스트 및 후기 해시태그 게시\n총 30명 추첨\nhttps://example.com/hyundai-ioniq-testdrive"
+    },
+    {
+      "title": "네이버 쇼핑라이브 연말 특가 경품 이벤트",
+      "organizer": "네이버",
+      "prize": "1인 20만원 네이버페이 포인트",
+      "prize_value_krw": 200000,
+      "winners": 100,
+      "deadline": "2027-01-05",
+      "days_left": 29,
+      "expired": false,
+      "conditions": [
+        "네이버 로그인",
+        "라이브 방송 10분 이상 시청",
+        "채팅 참여"
+      ],
+      "requires_sns": false,
+      "requires_login": true,
+      "ai_auto_entry_forbidden": false,
+      "url": "https://example.com/naver-live-2026",
+      "score": 50.1,
+      "score_breakdown": {
+        "per_winner_krw": 2000,
+        "value_part": 55.0,
+        "effort_multiplier": 0.91,
+        "penalty": 0.09,
+        "days_left": 29,
+        "expired": false
+      },
+      "source": "heuristic",
+      "raw_text": "네이버 쇼핑라이브 연말 특가 경품 이벤트\n주최: 네이버\n경품: 1인 20만원 네이버페이 포인트\n마감: 2027-01-05\n참여 조건: 네이버 로그인, 라이브 방송 10분 이상 시청, 채팅 참여\n총 100명 추첨\nhttps://example.com/naver-live-2026"
+    },
+    {
+      "title": "카카오뱅크 신규 고객 웰컴 이벤트",
+      "organizer": "카카오뱅크",
+      "prize": "1인 5만원 카카오페이 포인트",
+      "prize_value_krw": 50000,
+      "winners": 1000,
+      "deadline": "2026-12-31",
+      "days_left": 24,
+      "expired": false,
+      "conditions": [
+        "카카오뱅크 앱 설치",
+        "회원가입",
+        "로그인",
+        "첫 입금 1만원 이상"
+      ],
+      "requires_sns": false,
+      "requires_login": true,
+      "ai_auto_entry_forbidden": false,
+      "url": "https://example.com/kakaobank-welcome",
+      "score": 25.3,
+      "score_breakdown": {
+        "per_winner_krw": 50,
+        "value_part": 28.5,
+        "effort_multiplier": 0.89,
+        "penalty": 0.11,
+        "days_left": 24,
+        "expired": false
+      },
+      "source": "heuristic",
+      "raw_text": "카카오뱅크 신규 고객 웰컴 이벤트\n주최: 카카오뱅크\n경품: 1인 5만원 카카오페이 포인트\n마감: 2026-12-31\n참여 조건: 카카오뱅크 앱 설치, 회원가입 및 로그인, 첫 입금 1만원 이상\n총 1,000명 추첨\nhttps://example.com/kakaobank-welcome"
+    },
+    {
+      "title": "소상공인시장진흥공단 정책 만족도 설문 이벤트",
+      "organizer": "소상공인시장진흥공단",
+      "prize": "1인 1만원 온누리상품권",
+      "prize_value_krw": 10000,
+      "winners": 300,
+      "deadline": null,
+      "days_left": null,
+      "expired": false,
+      "conditions": [
+        "설문 10문항 응답",
+        "휴대폰 본인인증"
+      ],
+      "requires_sns": false,
+      "requires_login": true,
+      "ai_auto_entry_forbidden": false,
+      "url": "",
+      "score": 23.8,
+      "score_breakdown": {
+        "per_winner_krw": 33,
+        "value_part": 25.6,
+        "effort_multiplier": 0.93,
+        "penalty": 0.07,
+        "days_left": null,
+        "expired": false
+      },
+      "source": "heuristic",
+      "raw_text": "소상공인시장진흥공단 정책 만족도 설문 이벤트\n주최: 소상공인시장진흥공단\n경품: 1인 1만원 온누리상품권\n참여 조건: 설문 10문항 응답, 휴대폰 본인인증\n총 300명 추첨\n문의: 1357"
+    },
+    {
+      "title": "서울시 따릉이 이용 인증 이벤트",
+      "organizer": "서울시설공단",
+      "prize": "1인 2만원 모바일 문화상품권",
+      "prize_value_krw": 20000,
+      "winners": 500,
+      "deadline": "2026-11-30",
+      "days_left": -7,
+      "expired": true,
+      "conditions": [
+        "따릉이 앱 로그인",
+        "이용 인증샷 촬영",
+        "인스타그램 해시태그 게시"
+      ],
+      "requires_sns": true,
+      "requires_login": true,
+      "ai_auto_entry_forbidden": false,
+      "url": "https://example.com/seoul-bike-event",
+      "score": 0.0,
+      "score_breakdown": {
+        "per_winner_krw": 40,
+        "value_part": 26.9,
+        "effort_multiplier": 0.83,
+        "penalty": 0.17,
+        "days_left": -7,
+        "expired": true
+      },
+      "source": "heuristic",
+      "raw_text": "서울시 따릉이 이용 인증 이벤트\n주최: 서울시설공단\n경품: 1인 2만원 모바일 문화상품권\n마감: 2026-11-30\n참여 조건: 따릉이 앱 로그인, 이용 인증샷 촬영, 인스타그램 해시태그 게시\n총 500명 추첨\nhttps://example.com/seoul-bike-event"
+    }
+  ]
+}

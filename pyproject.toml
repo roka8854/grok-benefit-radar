@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-benefit-radar"
+version = "0.1.0"
+description = "한국어 공고·이벤트·경품을 xAI Grok 으로 구조화해 가성비 점수로 정렬하는 CLI + 로컬 웹 UI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Hyunwoo Song", email = "roka8854@naver.com" }]
+keywords = ["grok", "xai", "korean", "nlp", "giveaway", "benefit", "cli", "radar"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Korean",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+http = ["httpx>=0.27"]
+openai = ["openai>=1.40"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/roka8854/grok-benefit-radar"
+Repository = "https://github.com/roka8854/grok-benefit-radar"
+Issues = "https://github.com/roka8854/grok-benefit-radar/issues"
+
+[project.scripts]
+grok-benefit-radar = "grok_benefit_radar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
